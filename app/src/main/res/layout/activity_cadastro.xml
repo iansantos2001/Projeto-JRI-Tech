@@ -53,7 +53,7 @@
 
     <EditText
         android:id="@+id/editTextText"
-        style="@style/stl_campoCadastro"
+        style="@style/stl_campo_cadastro"
         android:layout_marginStart="21dp"
         android:layout_marginEnd="21dp"
         android:ems="10"
@@ -65,7 +65,7 @@
 
     <EditText
         android:id="@+id/editTextText4"
-        style="@style/stl_campoCadastro"
+        style="@style/stl_campo_cadastro"
         android:layout_marginStart="21dp"
         android:layout_marginEnd="21dp"
         android:drawableStart="@drawable/ic_email"
@@ -93,7 +93,7 @@
 
             <EditText
                 android:id="@+id/editTextText22"
-                style="@style/stl_campoCadastro"
+                style="@style/stl_campo_cadastro"
                 android:layout_marginStart="21dp"
                 android:layout_marginEnd="5dp"
                 android:layout_weight="1"
@@ -103,7 +103,7 @@
 
             <EditText
                 android:id="@+id/editTextText23"
-                style="@style/stl_campoCadastro"
+                style="@style/stl_campo_cadastro"
                 android:layout_height="wrap_content"
                 android:layout_marginEnd="21dp"
                 android:layout_weight="1"
@@ -124,7 +124,7 @@
 
                 <EditText
                     android:id="@+id/editTextText24"
-                    style="@style/stl_campoCadastro"
+                    style="@style/stl_campo_cadastro"
                     android:layout_marginStart="21dp"
                     android:layout_marginEnd="5dp"
                     android:layout_weight="1"
@@ -134,7 +134,7 @@
 
                 <EditText
                     android:id="@+id/editTextText25"
-                    style="@style/stl_campoCadastro"
+                    style="@style/stl_campo_cadastro"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginEnd="21dp"
@@ -149,7 +149,7 @@
 
         <EditText
             android:id="@+id/editTextText26"
-            style="@style/stl_campoCadastro"
+            style="@style/stl_campo_cadastro"
             android:layout_marginStart="21dp"
             android:layout_marginEnd="21dp"
             android:layout_width="match_parent"
@@ -162,7 +162,7 @@
 
         <EditText
             android:id="@+id/editTextText28"
-            style="@style/stl_campoCadastro"
+            style="@style/stl_campo_cadastro"
             android:layout_marginStart="21dp"
             android:layout_marginEnd="21dp"
             android:layout_width="match_parent"

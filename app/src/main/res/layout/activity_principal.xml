@@ -4,18 +4,14 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/main"
     android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    tools:context=".PrincipalActivity">
+    android:layout_height="match_parent">
 
-
-
-    <!-- BARRA DE NAVEGAÇÃO INFERIOR -->
+    <!-- BARRA DE FILTROS -->
     <LinearLayout
         android:id="@+id/barraFiltros"
         android:layout_width="match_parent"
         android:layout_height="50dp"
         android:layout_marginTop="5dp"
-        android:background="#F5F1F9"
         android:gravity="center"
         android:orientation="horizontal"
         android:paddingHorizontal="8dp"
@@ -24,51 +20,36 @@
         app:layout_constraintTop_toBottomOf="@id/cabecalho">
 
         <TextView
-            android:layout_width="0dp"
-            android:layout_height="42dp"
-            android:layout_weight="1"
+            style="@style/stl_barra_filtros"
             android:background="@drawable/bg_filtro_ativo"
-            android:gravity="center"
             android:text="Todas"
-            android:textColor="#FFFFFF"
-            android:textSize="14sp"
-            android:textStyle="bold" />
+            android:textColor="@color/white"
+            android:textStyle="bold"/>
 
         <TextView
-            android:layout_width="0dp"
-            android:layout_height="42dp"
+            style="@style/stl_barra_filtros"
             android:layout_marginStart="6dp"
-            android:layout_weight="1"
             android:background="@drawable/bg_filtro_inativo"
-            android:gravity="center"
             android:text="Em Análise"
-            android:textColor="#252035"
-            android:textSize="13sp" />
+            android:textColor="@color/black"/>
 
         <TextView
-            android:layout_width="0dp"
-            android:layout_height="42dp"
+            style="@style/stl_barra_filtros"
             android:layout_marginStart="6dp"
-            android:layout_weight="1"
             android:background="@drawable/bg_filtro_inativo"
-            android:gravity="center"
             android:text="Entrevista"
-            android:textColor="#252035"
-            android:textSize="13sp" />
+            android:textColor="@color/black"/>
 
         <TextView
-            android:layout_width="0dp"
-            android:layout_height="42dp"
+            style="@style/stl_barra_filtros"
             android:layout_marginStart="6dp"
-            android:layout_weight="1"
             android:background="@drawable/bg_filtro_inativo"
-            android:gravity="center"
             android:text="Contratado"
-            android:textColor="#252035"
-            android:textSize="12sp" />
+            android:textColor="@color/black"/>
 
     </LinearLayout>
 
+    <!-- CANDIDATURAS -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="550dp"
@@ -76,21 +57,12 @@
         android:padding="12dp"
         app:layout_constraintBottom_toTopOf="@id/bottomNavigation"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.0"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/barraFiltros"
-        app:layout_constraintVertical_bias="1.0">
+        app:layout_constraintTop_toBottomOf="@id/barraFiltros">
 
         <!-- BURGER KING -->
         <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="115dp"
-            android:layout_marginBottom="12dp"
-            android:background="@drawable/bg_candidatura"
-            android:elevation="3dp"
-            android:gravity="center_vertical"
-            android:orientation="horizontal"
-            android:padding="12dp">
+            style="@style/stl_candidatura">
 
             <ImageView
                 android:layout_width="75dp"
@@ -110,28 +82,16 @@
                 android:orientation="vertical">
 
                 <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="Burger King"
-                    android:textColor="#171421"
-                    android:textSize="18sp"
-                    android:textStyle="bold" />
+                    style="@style/stl_titulo_candidatura"
+                    android:text="Burger King"/>
 
                 <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="Atendente de restaurante"
-                    android:textColor="#6741A6"
-                    android:textSize="13sp"
-                    android:textStyle="bold" />
+                    style="@style/stl_subTitulo_candidatura"
+                    android:text="Atendente de restaurante"/>
 
                 <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="5dp"
-                    android:text="♙ Candidato: João Silva"
-                    android:textColor="#514B5C"
-                    android:textSize="12sp" />
+                    style="@style/stl_candidato"
+                    android:text="👤 Candidato: João Silva"/>
 
                 <LinearLayout
                     android:layout_width="match_parent"
@@ -141,22 +101,17 @@
                     android:orientation="horizontal">
 
                     <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="30dp"
+                        style="@style/stl_status_candidatura"
                         android:background="@drawable/bg_status_roxo"
-                        android:gravity="center"
-                        android:paddingHorizontal="8dp"
-                        android:text="◷ Em Análise"
-                        android:textColor="#6741A6"
-                        android:textSize="11sp"
-                        android:textStyle="bold" />
+                        android:text="🕑 Em Análise"
+                        android:textColor="#6741A6"/>
 
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginStart="8dp"
-                        android:text="▦ 04/11/2026"
-                        android:textColor="#514B5C"
+                        android:text="🗓️ 04/11/2026"
+                        android:textColor="@color/cinza_escuro"
                         android:textSize="11sp" />
 
                 </LinearLayout>
@@ -164,27 +119,13 @@
             </LinearLayout>
 
             <TextView
-                android:layout_width="32dp"
-                android:layout_height="32dp"
-                android:layout_marginStart="5dp"
-                android:background="@drawable/bg_filtro_ativo"
-                android:gravity="center"
-                android:text="➜"
-                android:textColor="#FFFFFF"
-                android:textSize="18sp" />
+                style="@style/stl_botao_candidatura"/>
 
         </LinearLayout>
 
         <!-- IFOOD -->
         <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="115dp"
-            android:layout_marginBottom="12dp"
-            android:background="@drawable/bg_candidatura"
-            android:elevation="3dp"
-            android:gravity="center_vertical"
-            android:orientation="horizontal"
-            android:padding="12dp">
+            style="@style/stl_candidatura">
 
             <ImageView
                 android:layout_width="75dp"
@@ -204,28 +145,16 @@
                 android:orientation="vertical">
 
                 <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="iFood"
-                    android:textColor="#171421"
-                    android:textSize="18sp"
-                    android:textStyle="bold" />
+                    style="@style/stl_titulo_candidatura"
+                    android:text="iFood"/>
 
                 <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="Entregador"
-                    android:textColor="#6741A6"
-                    android:textSize="13sp"
-                    android:textStyle="bold" />
+                    style="@style/stl_subTitulo_candidatura"
+                    android:text="Entregador"/>
 
                 <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="5dp"
-                    android:text="♙ Candidato: Carlos Mendes"
-                    android:textColor="#514B5C"
-                    android:textSize="12sp" />
+                    style="@style/stl_candidato"
+                    android:text="👤 Candidato: Carlos Mendes"/>
 
                 <LinearLayout
                     android:layout_width="match_parent"
@@ -235,22 +164,17 @@
                     android:orientation="horizontal">
 
                     <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="30dp"
-                        android:background="#DDF1D9"
-                        android:gravity="center"
-                        android:paddingHorizontal="8dp"
-                        android:text="✓ Currículo Recebido"
-                        android:textColor="#368C35"
-                        android:textSize="11sp"
-                        android:textStyle="bold" />
+                        style="@style/stl_status_candidatura"
+                        android:background="@drawable/bg_status_verde"
+                        android:text="✅ Currículo Recebido"
+                        android:textColor="@color/verde_escuro"/>
 
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginStart="8dp"
-                        android:text="▦ 03/11/2026"
-                        android:textColor="#514B5C"
+                        android:text="🗓️ 03/11/2026"
+                        android:textColor="@color/cinza_escuro"
                         android:textSize="11sp" />
 
                 </LinearLayout>
@@ -258,27 +182,13 @@
             </LinearLayout>
 
             <TextView
-                android:layout_width="32dp"
-                android:layout_height="32dp"
-                android:layout_marginStart="5dp"
-                android:background="@drawable/bg_filtro_ativo"
-                android:gravity="center"
-                android:text="➜"
-                android:textColor="#FFFFFF"
-                android:textSize="18sp" />
+                style="@style/stl_botao_candidatura"/>
 
         </LinearLayout>
 
         <!-- CIEE -->
         <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="115dp"
-            android:layout_marginBottom="12dp"
-            android:background="@drawable/bg_candidatura"
-            android:elevation="3dp"
-            android:gravity="center_vertical"
-            android:orientation="horizontal"
-            android:padding="12dp">
+            style="@style/stl_candidatura">
 
             <ImageView
                 android:layout_width="75dp"
@@ -298,28 +208,16 @@
                 android:orientation="vertical">
 
                 <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="CIEE"
-                    android:textColor="#171421"
-                    android:textSize="18sp"
-                    android:textStyle="bold" />
+                    style="@style/stl_titulo_candidatura"
+                    android:text="CIEE"/>
 
                 <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="Estagiário de TI"
-                    android:textColor="#6741A6"
-                    android:textSize="13sp"
-                    android:textStyle="bold" />
+                    style="@style/stl_subTitulo_candidatura"
+                    android:text="Estagiário de TI"/>
 
                 <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="5dp"
-                    android:text="♙ Candidato: Ana Souza"
-                    android:textColor="#514B5C"
-                    android:textSize="12sp" />
+                    style="@style/stl_candidato"
+                    android:text="👤 Candidato: Ana Souza"/>
 
                 <LinearLayout
                     android:layout_width="match_parent"
@@ -329,22 +227,17 @@
                     android:orientation="horizontal">
 
                     <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="30dp"
-                        android:background="#D9E9FA"
-                        android:gravity="center"
-                        android:paddingHorizontal="8dp"
+                        style="@style/stl_status_candidatura"
+                        android:background="@drawable/bg_status_azul"
                         android:text="⌛ Aguardando Retorno"
-                        android:textColor="#2766A4"
-                        android:textSize="11sp"
-                        android:textStyle="bold" />
+                        android:textColor="#2766A4"/>
 
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginStart="8dp"
-                        android:text="▦ 02/11/2026"
-                        android:textColor="#514B5C"
+                        android:text="🗓️ 02/11/2026"
+                        android:textColor="@color/cinza_escuro"
                         android:textSize="11sp" />
 
                 </LinearLayout>
@@ -352,27 +245,13 @@
             </LinearLayout>
 
             <TextView
-                android:layout_width="32dp"
-                android:layout_height="32dp"
-                android:layout_marginStart="5dp"
-                android:background="@drawable/bg_filtro_ativo"
-                android:gravity="center"
-                android:text="➜"
-                android:textColor="#FFFFFF"
-                android:textSize="18sp" />
+                style="@style/stl_botao_candidatura"/>
 
         </LinearLayout>
 
         <!-- LOJAS RENNER -->
         <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="115dp"
-            android:layout_marginBottom="12dp"
-            android:background="@drawable/bg_candidatura"
-            android:elevation="3dp"
-            android:gravity="center_vertical"
-            android:orientation="horizontal"
-            android:padding="12dp">
+            style="@style/stl_candidatura">
 
             <ImageView
                 android:layout_width="75dp"
@@ -394,28 +273,16 @@
                 android:orientation="vertical">
 
                 <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="Lojas Renner"
-                    android:textColor="#171421"
-                    android:textSize="18sp"
-                    android:textStyle="bold" />
+                    style="@style/stl_titulo_candidatura"
+                    android:text="Lojas Renner"/>
 
                 <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="Vendedor(a)"
-                    android:textColor="#6741A6"
-                    android:textSize="13sp"
-                    android:textStyle="bold" />
+                    style="@style/stl_subTitulo_candidatura"
+                    android:text="Vendedor(a)"/>
 
                 <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="5dp"
-                    android:text="♙ Candidato: Lucas Pereira"
-                    android:textColor="#514B5C"
-                    android:textSize="12sp" />
+                    style="@style/stl_candidato"
+                    android:text="👤 Candidato: Lucas Pereira"/>
 
                 <LinearLayout
                     android:layout_width="match_parent"
@@ -425,22 +292,17 @@
                     android:orientation="horizontal">
 
                     <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="30dp"
-                        android:background="#E5E0ED"
-                        android:gravity="center"
-                        android:paddingHorizontal="8dp"
-                        android:text="✓ Currículo Recebido"
-                        android:textColor="#514B5C"
-                        android:textSize="11sp"
-                        android:textStyle="bold" />
+                        style="@style/stl_status_candidatura"
+                        android:background="@drawable/bg_status_verde"
+                        android:text="✅ Currículo Recebido"
+                        android:textColor="@color/verde_escuro"/>
 
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginStart="8dp"
-                        android:text="▦ 01/11/2026"
-                        android:textColor="#514B5C"
+                        android:text="🗓️ 01/11/2026"
+                        android:textColor="@color/cinza_escuro"
                         android:textSize="11sp" />
 
                 </LinearLayout>
@@ -448,33 +310,27 @@
             </LinearLayout>
 
             <TextView
-                android:layout_width="32dp"
-                android:layout_height="32dp"
-                android:layout_marginStart="5dp"
-                android:background="@drawable/bg_filtro_ativo"
-                android:gravity="center"
-                android:text="➜"
-                android:textColor="#FFFFFF"
-                android:textSize="18sp" />
+                style="@style/stl_botao_candidatura"/>
 
         </LinearLayout>
 
     </LinearLayout>
 
+    <!-- NAVEGATÇÃO -->
     <LinearLayout
         android:id="@+id/bottomNavigation"
         android:layout_width="match_parent"
         android:layout_height="55dp"
         android:orientation="horizontal"
         android:gravity="center"
-        android:background="#FFFFFF"
+        android:background="@color/white"
         android:elevation="8dp"
         android:paddingHorizontal="8dp"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent">
 
-        <!-- INÍCIO -->
+        <!-- INICIO -->
         <LinearLayout
             android:layout_width="0dp"
             android:layout_height="match_parent"
@@ -493,7 +349,7 @@
                 android:text="Início"
                 android:textSize="11sp"
                 android:textStyle="bold"
-                android:textColor="#59349B"/>
+                android:textColor="@color/roxo"/>
 
         </LinearLayout>
 
@@ -516,7 +372,7 @@
                 android:text="Vagas"
                 android:textSize="11sp"
                 android:textStyle="bold"
-                android:textColor="#59349B"/>
+                android:textColor="@color/roxo"/>
 
         </LinearLayout>
 
@@ -532,7 +388,7 @@
                 android:layout_width="25dp"
                 android:layout_height="25dp"
                 android:src="@drawable/ic_trabalho"
-                app:tint="#59349B"
+                app:tint="@color/roxo"
                 android:contentDescription="Candidaturas"/>
 
             <TextView
@@ -541,7 +397,7 @@
                 android:text="Candidaturas"
                 android:textSize="11sp"
                 android:textStyle="bold"
-                android:textColor="#59349B"/>
+                android:textColor="@color/roxo"/>
 
         </LinearLayout>
 
@@ -564,12 +420,13 @@
                 android:text="Perfil"
                 android:textSize="11sp"
                 android:textStyle="bold"
-                android:textColor="#59349B"/>
+                android:textColor="@color/roxo"/>
 
         </LinearLayout>
 
     </LinearLayout>
 
+    <!-- CABEÇALHO -->
     <LinearLayout
         android:id="@+id/cabecalho"
         android:layout_width="match_parent"
@@ -601,27 +458,15 @@
 
             <TextView
                 android:id="@+id/textView"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="5dp"
-                android:layout_weight="1"
+                style="@style/stl_titulo_pg_principal"
                 android:text="Minhas Candidaturas"
-                android:textColor="@color/white"
-                android:textSize="16sp"
-                android:textStyle="bold"
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toStartOf="parent" />
 
             <TextView
                 android:id="@+id/textView9"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginEnd="18dp"
-                android:layout_weight="1"
+                style="@style/stl_subTitulo_pg_principal"
                 android:text="Acompanhe o status das suas\ncandidaturas aqui!"
-                android:textColor="@color/cinza"
-                android:textSize="10sp"
-                android:textStyle="bold"
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toStartOf="parent" />
 

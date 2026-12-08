@@ -2,9 +2,17 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="roxo">#6741A6</color>
+    <color name="roxo_escuro">#59349B</color>
     <color name="cinza">#C4A7F5</color>
+    <color name="cinza_escuro">#514B5C</color>
     <color name="clr_campoFundo">#48226E</color>
     <color name="verde">#4CAF50</color>
+    <color name="verde_escuro">#368C35</color>
     <color name="bg_roxo">#562A83</color>
     <color name="bordaMoldura">#7E4AB2</color>
+    <color name="status_roxo">#EEE5F8</color>
+    <color name="status_verde">#DDF1D9</color>
+    <color name="status_azul">#D9E9FA</color>
+    <color name="status_cinza">#E5E0ED</color>
 </resources>
