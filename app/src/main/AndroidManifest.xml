@@ -12,13 +12,19 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.ProjAKJRITech">
         <activity
-            android:name=".PrincipalActivity"
+            android:name=".controller.ListaCurriculoActivity"
             android:exported="false" />
         <activity
-            android:name=".CadastroActivity"
+            android:name=".controller.CurriculoActivity"
             android:exported="false" />
         <activity
-            android:name=".MainActivity"
+            android:name=".controller.PrincipalActivity"
+            android:exported="false" />
+        <activity
+            android:name=".controller.CadastroActivity"
+            android:exported="false" />
+        <activity
+            android:name=".controller.MainActivity"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />

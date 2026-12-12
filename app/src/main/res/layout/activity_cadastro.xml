@@ -5,14 +5,12 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/bg_roxo"
-    tools:context=".CadastroActivity">
+    android:background="@drawable/fundo_clique_servicos"
+    tools:context=".controller.CadastroActivity">
 
     <TextView
         android:id="@+id/textView3"
         style="@style/stl_titulo"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
         android:layout_marginTop="15dp"
         android:drawableStart="@drawable/ic_trabalho"
         android:drawablePadding="5dp"
@@ -34,8 +32,6 @@
     <TextView
         android:id="@+id/textView2"
         style="@style/stl_titulo"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
         android:text="Cadastre-se"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
@@ -44,18 +40,18 @@
     <TextView
         android:id="@+id/textView4"
         style="@style/stl_subTitulo"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
         android:text="Crie sua conta e faça parte\n     da nossa plataforma"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/textView2" />
 
     <EditText
-        android:id="@+id/editTextText"
+        android:id="@+id/edt_nome"
         style="@style/stl_campo_cadastro"
         android:layout_marginStart="21dp"
         android:layout_marginEnd="21dp"
+        android:drawableStart="@drawable/ic_usuario"
+        android:drawablePadding="5dp"
         android:ems="10"
         android:hint="Nome completo:"
         android:inputType="text"
@@ -64,7 +60,7 @@
         app:layout_constraintTop_toBottomOf="@+id/textView4" />
 
     <EditText
-        android:id="@+id/editTextText4"
+        android:id="@+id/edt_email"
         style="@style/stl_campo_cadastro"
         android:layout_marginStart="21dp"
         android:layout_marginEnd="21dp"
@@ -75,7 +71,7 @@
         android:inputType="textEmailAddress"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/editTextText" />
+        app:layout_constraintTop_toBottomOf="@+id/edt_nome" />
 
     <LinearLayout
         android:id="@+id/linearLayout2"
@@ -84,7 +80,7 @@
         android:orientation="vertical"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/editTextText4">
+        app:layout_constraintTop_toBottomOf="@+id/edt_email">
 
         <LinearLayout
             android:layout_width="match_parent"
@@ -92,20 +88,24 @@
             android:orientation="horizontal">
 
             <EditText
-                android:id="@+id/editTextText22"
+                android:id="@+id/edt_cpf"
                 style="@style/stl_campo_cadastro"
                 android:layout_marginStart="21dp"
                 android:layout_marginEnd="5dp"
+                android:drawableStart="@drawable/ic_cartao_identificacao"
+                android:drawablePadding="5dp"
                 android:layout_weight="1"
                 android:ems="10"
                 android:hint="CPF:"
                 android:inputType="number" />
 
             <EditText
-                android:id="@+id/editTextText23"
+                android:id="@+id/edt_telefone"
                 style="@style/stl_campo_cadastro"
                 android:layout_height="wrap_content"
                 android:layout_marginEnd="21dp"
+                android:drawableStart="@drawable/ic_telefone"
+                android:drawablePadding="5dp"
                 android:layout_weight="1"
                 android:ems="10"
                 android:hint="Telefone"
@@ -123,17 +123,19 @@
                 android:orientation="horizontal">
 
                 <EditText
-                    android:id="@+id/editTextText24"
+                    android:id="@+id/edt_cidade"
                     style="@style/stl_campo_cadastro"
                     android:layout_marginStart="21dp"
                     android:layout_marginEnd="5dp"
+                    android:drawableStart="@drawable/ic_localizacao"
+                    android:drawablePadding="5dp"
                     android:layout_weight="1"
                     android:ems="1"
                     android:hint="Cidade:"
                     android:inputType="text" />
 
                 <EditText
-                    android:id="@+id/editTextText25"
+                    android:id="@+id/edt_uf"
                     style="@style/stl_campo_cadastro"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
@@ -148,7 +150,7 @@
         </LinearLayout>
 
         <EditText
-            android:id="@+id/editTextText26"
+            android:id="@+id/edt_senha"
             style="@style/stl_campo_cadastro"
             android:layout_marginStart="21dp"
             android:layout_marginEnd="21dp"
@@ -161,7 +163,7 @@
             android:inputType="textPassword" />
 
         <EditText
-            android:id="@+id/editTextText28"
+            android:id="@+id/edt_confirmar_senha"
             style="@style/stl_campo_cadastro"
             android:layout_marginStart="21dp"
             android:layout_marginEnd="21dp"
@@ -175,7 +177,7 @@
     </LinearLayout>
 
     <androidx.appcompat.widget.AppCompatButton
-        android:id="@+id/button6"
+        android:id="@+id/btn_cadastrar"
         style="@style/stl_btnCadastro"
         android:text="Cadastrar"
         app:layout_constraintEnd_toEndOf="parent"
@@ -191,10 +193,10 @@
         android:text="Já tem uma conta?"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/button6" />
+        app:layout_constraintTop_toBottomOf="@+id/btn_cadastrar" />
 
     <TextView
-        android:id="@+id/textView16"
+        android:id="@+id/txt_entrar"
         style="@style/stl_link_entrar"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
@@ -203,6 +205,6 @@
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toEndOf="@+id/textView15"
-        app:layout_constraintTop_toBottomOf="@+id/button6" />
+        app:layout_constraintTop_toBottomOf="@+id/btn_cadastrar" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>

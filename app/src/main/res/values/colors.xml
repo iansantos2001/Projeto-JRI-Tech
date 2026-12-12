@@ -10,9 +10,11 @@
     <color name="verde">#4CAF50</color>
     <color name="verde_escuro">#368C35</color>
     <color name="bg_roxo">#562A83</color>
-    <color name="bordaMoldura">#7E4AB2</color>
+    <color name="borda_moldura">#7E4AB2</color>
     <color name="status_roxo">#EEE5F8</color>
     <color name="status_verde">#DDF1D9</color>
     <color name="status_azul">#D9E9FA</color>
     <color name="status_cinza">#E5E0ED</color>
+    <color name="clr_moldura_lista">#9B6DC2</color>
+    <color name="clr_branco_transparente">#22FFFFFF</color>
 </resources>

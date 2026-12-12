@@ -119,7 +119,8 @@
             </LinearLayout>
 
             <TextView
-                style="@style/stl_botao_candidatura"/>
+                android:id="@+id/btn_burguer_king"
+                style="@style/stl_botao_candidatura" />
 
         </LinearLayout>
 
@@ -182,7 +183,8 @@
             </LinearLayout>
 
             <TextView
-                style="@style/stl_botao_candidatura"/>
+                android:id="@+id/btn_ifood"
+                style="@style/stl_botao_candidatura" />
 
         </LinearLayout>
 
@@ -245,7 +247,8 @@
             </LinearLayout>
 
             <TextView
-                style="@style/stl_botao_candidatura"/>
+                android:id="@+id/btn_ciee"
+                style="@style/stl_botao_candidatura" />
 
         </LinearLayout>
 
@@ -310,13 +313,14 @@
             </LinearLayout>
 
             <TextView
-                style="@style/stl_botao_candidatura"/>
+                android:id="@+id/btn_lojas_renner"
+                style="@style/stl_botao_candidatura" />
 
         </LinearLayout>
 
     </LinearLayout>
 
-    <!-- NAVEGATÇÃO -->
+    <!-- NAVEGAÇÃO INFERIOR -->
     <LinearLayout
         android:id="@+id/bottomNavigation"
         android:layout_width="match_parent"
@@ -427,7 +431,7 @@
     </LinearLayout>
 
     <!-- CABEÇALHO -->
-    <LinearLayout
+        <LinearLayout
         android:id="@+id/cabecalho"
         android:layout_width="match_parent"
         android:layout_height="60dp"

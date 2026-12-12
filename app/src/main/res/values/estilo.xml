@@ -25,7 +25,7 @@
     </style>
 
     <style name="stl_moldura">
-        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_width">380dp</item>
         <item name="android:layout_height">380dp</item>
         <item name="android:layout_marginHorizontal">20dp</item>
         <item name="android:background">@drawable/bg_moldura</item>
@@ -202,5 +202,27 @@
         <item name="android:text">"➜"</item>
         <item name="android:textColor">#FFFFFF</item>
         <item name="android:textSize">18sp</item>
+    </style>
+
+    <!-- Curriculo -->
+    <style name="stl_campo_curriculo">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginHorizontal">50dp</item>
+        <item name="android:padding">10dp</item>
+        <item name="android:background">@drawable/bg_moldura</item>
+        <item name="android:textColor">@color/cinza</item>
+        <item name="android:layout_marginTop">25dp</item>
+        <item name="android:textColorHint">@color/cinza</item>
+    </style>
+
+    <!-- Lista dos Currículos -->
+
+    <style name="stl_moldura_lista">
+        <item name="android:layout_width">380dp</item>
+        <item name="android:layout_height">380dp</item>
+        <item name="android:layout_marginHorizontal">20dp</item>
+        <item name="android:background">@drawable/bg_moldura_lista</item>
+        <item name="android:layout_marginTop">20dp</item>
     </style>
 </resources>
