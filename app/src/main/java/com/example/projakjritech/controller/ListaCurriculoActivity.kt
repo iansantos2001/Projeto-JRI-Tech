@@ -46,8 +46,6 @@ class ListaCurriculoActivity : AppCompatActivity() {
 
         this.binding.lstLista.adapter = adaptador
 
-        //lll
-
         registerForContextMenu(this.binding.lstLista)
 
         this.binding.btnCriarCurriculo.setOnClickListener {

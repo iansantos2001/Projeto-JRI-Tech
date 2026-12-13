@@ -39,5 +39,12 @@ class CurriculoActivity : AppCompatActivity() {
 
             startActivity(Intent(this, ListaCurriculoActivity::class.java) )
         }
+
+        this.binding.btnLimpar.setOnClickListener {
+            this.binding.edtInformacoes.text.clear()
+            this.binding.edtCandidato.text.clear()
+            this.binding.edtExperienciaProfissional.text.clear()
+            this.binding.edtData.text.clear()
+        }
     }
 }
